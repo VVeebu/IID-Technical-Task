@@ -1,0 +1,11 @@
+# secrets
+.env
+
+# environment / caches
+.venv/
+__pycache__/
+*.pyc
+
+# generated at runtime (contain contact history / alerts)
+contact_log.csv
+alerts.log

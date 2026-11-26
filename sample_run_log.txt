@@ -1,0 +1,31 @@
+Fetched 25 sign-up rows
+
+[OK]   EXPA-10001 (Andi) -> Leadership (conf=0.75, source=mock_llm) | drafted 323 chars
+[OK]   EXPA-10002 (Siti) -> Technical (conf=0.75, source=mock_llm) | drafted 284 chars
+[OK]   EXPA-10003 (Budi) -> Leadership (conf=0.75, source=mock_llm) | drafted 310 chars
+[OK]   EXPA-10004 (Dewi) -> Technical (conf=0.8, source=mock_llm) | drafted 287 chars
+[OK]   EXPA-10005 (Rizky) -> Leadership (conf=0.8, source=mock_llm) | drafted 310 chars
+[OK]   EXPA-10006 (Putri) -> Technical (conf=0.67, source=mock_llm) | drafted 284 chars
+[OK]   EXPA-10007 (Fajar) -> Leadership (conf=0.8, source=mock_llm) | drafted 311 chars
+[OK]   EXPA-10008 (Maya) -> Technical (conf=0.83, source=mock_llm) | drafted 281 chars
+[SKIP] EXPA-10005 (Rizky) -> duplicate, already contacted
+[FAIL] EXPA-10009 (Clara) -> ValueError: malformed phone number (expected Indonesian mobile format)
+[ALERT] signup=EXPA-10009 :: processing failed: ValueError: malformed phone number (expected Indonesian mobile format)
+[OK]   EXPA-10010 (Hendra) -> Technical (conf=0.8, source=mock_llm) | drafted 287 chars
+[OK]   EXPA-10011 (Aulia) -> Leadership (conf=0.67, source=mock_llm) | drafted 309 chars
+[OK]   EXPA-10012 (Dimas) -> Technical (conf=0.75, source=mock_llm) | drafted 283 chars
+[OK]   EXPA-10013 (Nadia) -> Leadership (conf=0.75, source=mock_llm) | drafted 326 chars
+[OK]   EXPA-10014 (Yoga) -> Technical (conf=0.8, source=mock_llm) | drafted 286 chars
+[OK]   EXPA-10015 (Intan) -> Leadership (conf=0.67, source=mock_llm) | drafted 308 chars
+[OK]   EXPA-10016 (Galih) -> Technical (conf=0.83, source=mock_llm) | drafted 282 chars
+[FAIL] EXPA-10017 (Rina) -> ValueError: malformed phone number (expected Indonesian mobile format)
+[ALERT] signup=EXPA-10017 :: processing failed: ValueError: malformed phone number (expected Indonesian mobile format)
+[OK]   EXPA-10018 (Bayu) -> Technical (conf=0.67, source=mock_llm) | drafted 283 chars
+[OK]   EXPA-10019 (Lia) -> Leadership (conf=0.67, source=mock_llm) | drafted 310 chars
+[SKIP] EXPA-10012 (Dimas) -> duplicate, already contacted
+[OK]   EXPA-10020 (Eko) -> Technical (conf=0.67, source=mock_llm) | drafted 281 chars
+[OK]   EXPA-10021 (Sari) -> Leadership (conf=0.67, source=mock_llm) | drafted 310 chars
+[OK]   EXPA-10022 (Tegar) -> Technical (conf=0.8, source=mock_llm) | drafted 288 chars
+[OK]   EXPA-10023 (Wulan) -> Leadership (conf=0.75, source=mock_llm) | drafted 309 chars
+
+Done. success=21 skipped_duplicate=2 failed=2

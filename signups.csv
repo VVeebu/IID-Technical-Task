@@ -1,0 +1,26 @@
+signup_id,first_name,last_name,email,phone,home_lc,signup_date,interest_text
+EXPA-10001,Andi,Pratama,andi.pratama@example.com,081234567801,AIESEC in Universitas Indonesia,2026-11-20,I want to lead a team and gain real leadership experience while working abroad.
+EXPA-10002,Siti,Rahmawati,siti.rahmawati@example.com,+6281234567802,AIESEC in Bandung,2026-11-20,Saya tertarik belajar pemrograman dan membangun aplikasi web di startup luar negeri.
+EXPA-10003,Budi,Santoso,budi.santoso@example.com,085234567803,AIESEC in Surabaya,2026-11-20,Ingin menjadi pemimpin yang lebih baik dan belajar mengelola organisasi.
+EXPA-10004,Dewi,Lestari,dewi.lestari@example.com,081334567804,AIESEC in Yogyakarta,2026-11-21,"I love data analysis and machine learning, and I want a software engineering internship."
+EXPA-10005,Rizky,Ramadhan,rizky.ramadhan@example.com,081234567805,AIESEC in Jakarta,2026-11-21,I'd like to manage projects and inspire a team of volunteers.
+EXPA-10006,Putri,Anggraini,putri.anggraini@example.com,087734567806,AIESEC in Malang,2026-11-21,Saya ingin belajar coding dan mengembangkan kemampuan di bidang teknologi.
+EXPA-10007,Fajar,Nugroho,fajar.nugroho@example.com,+6282134567807,AIESEC in Semarang,2026-11-22,Pengen ikut proyek kepemimpinan dan organisasi supaya lebih percaya diri memimpin tim.
+EXPA-10008,Maya,Kusuma,maya.kusuma@example.com,081934567808,AIESEC in Bali,2026-11-22,"I'm a computer science student interested in AI, cybersecurity, and software development."
+EXPA-10005,Rizky,Ramadhan,rizky.ramadhan@example.com,081234567805,AIESEC in Jakarta,2026-11-21,I'd like to manage projects and inspire a team of volunteers.
+EXPA-10009,Clara,Wijaya,clara.wijaya@example.com,0812-ABC-9999,AIESEC in Medan,2026-11-22,I want to develop my leadership and run community events.
+EXPA-10010,Hendra,Gunawan,hendra.gunawan@example.com,083834567810,AIESEC in Makassar,2026-11-22,Saya suka teknologi dan ingin jadi developer atau data engineer.
+EXPA-10011,Aulia,Fitri,aulia.fitri@example.com,+6281534567811,AIESEC in Padang,2026-11-23,Ingin mengasah kemampuan memimpin dan bekerja dalam tim internasional.
+EXPA-10012,Dimas,Saputra,dimas.saputra@example.com,081634567812,AIESEC in Bogor,2026-11-23,I want to build apps and learn cloud computing and DevOps abroad.
+EXPA-10013,Nadia,Permata,nadia.permata@example.com,085734567813,AIESEC in Universitas Gadjah Mada,2026-11-23,To become a confident leader and manage cross-cultural teams.
+EXPA-10014,Yoga,Aditya,yoga.aditya@example.com,081834567814,AIESEC in Palembang,2026-11-24,"Saya tertarik dengan IT, jaringan komputer, dan pengembangan software."
+EXPA-10015,Intan,Maharani,intan.maharani@example.com,+6285234567815,AIESEC in Depok,2026-11-24,I'm passionate about organizing events and leading student communities.
+EXPA-10016,Galih,Prasetyo,galih.prasetyo@example.com,082234567816,AIESEC in Solo,2026-11-24,"Pengen belajar web development, UI/UX, dan pemrograman Python."
+EXPA-10017,Rina,Susanti,rina.susanti@example.com,12345,AIESEC in Lampung,2026-11-24,Saya ingin belajar kepemimpinan dan manajemen tim.
+EXPA-10018,Bayu,Wicaksono,bayu.wicaksono@example.com,081334567818,AIESEC in Jember,2026-11-25,I want to work as a software engineer and explore artificial intelligence.
+EXPA-10019,Lia,Handayani,lia.handayani@example.com,+6287834567819,AIESEC in Pekanbaru,2026-11-25,Ingin menjadi pemimpin muda yang berdampak dan memimpin proyek sosial.
+EXPA-10012,Dimas,Saputra,dimas.saputra@example.com,081634567812,AIESEC in Bogor,2026-11-23,I want to build apps and learn cloud computing and DevOps abroad.
+EXPA-10020,Eko,Setiawan,eko.setiawan@example.com,081234567820,AIESEC in Jambi,2026-11-25,Saya mau belajar data science dan membuat aplikasi mobile.
+EXPA-10021,Sari,Utami,sari.utami@example.com,085634567821,AIESEC in Denpasar,2026-11-26,I hope to improve my teamwork and leadership by managing a project abroad.
+EXPA-10022,Tegar,Hidayat,tegar.hidayat@example.com,081434567822,AIESEC in Balikpapan,2026-11-26,"I like programming, robotics, and cybersecurity and want a tech internship."
+EXPA-10023,Wulan,Safitri,wulan.safitri@example.com,+6281734567823,AIESEC in Manado,2026-11-26,"Saya ingin mengembangkan diri, memimpin tim, dan belajar organisasi internasional."
